@@ -245,9 +245,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 32 produtos)",
+      "nome": "Guia de Tradução com IA",
+      "arquivo": "empresa/produtos/guia-traducao/guia-traducao-ia.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 33 produtos)",
       "arquivo": "bundle",
-      "preco": 1299.90,
+      "preco": 1349.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
