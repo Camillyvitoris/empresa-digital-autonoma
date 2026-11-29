@@ -154,9 +154,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 19 produtos)",
+      "nome": "Guia de Transcrição com IA",
+      "arquivo": "empresa/produtos/guia-transcricao/guia-transcricao-ia.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 20 produtos)",
       "arquivo": "bundle",
-      "preco": 599.90,
+      "preco": 649.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
