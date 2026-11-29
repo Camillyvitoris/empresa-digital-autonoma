@@ -231,9 +231,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 30 produtos)",
+      "nome": "Guia de Mentoria e Consultoria Online",
+      "arquivo": "empresa/produtos/guia-mentoria/guia-mentoria-consultoria.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 31 produtos)",
       "arquivo": "bundle",
-      "preco": 1199.90,
+      "preco": 1249.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
