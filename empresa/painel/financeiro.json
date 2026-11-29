@@ -25,14 +25,42 @@
       "arquivo": "empresa/produtos/prompts-pack/pack-prompts-ia-negocios.md",
       "preco": 39.90,
       "status": "pronto",
-      "plataforma": "a definir (Gumroad/Kiwify/Hotmart)"
+      "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
       "nome": "E-book: IA para Pequenos Negócios",
       "arquivo": "empresa/produtos/ebook-ia/guia-ia-pequenos-negocios.md",
       "preco": 29.90,
       "status": "pronto",
-      "plataforma": "a definir (Gumroad/Kiwify/Hotmart)"
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Mini-Ebook: 50 Ideias de Negócio com IA",
+      "arquivo": "empresa/produtos/mini-ebook-50-ideias/50-ideias-negocio-ia.md",
+      "preco": 14.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Kit de Templates de Posts para Instagram",
+      "arquivo": "empresa/produtos/kit-templates-instagram/templates-instagram.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Automação para Negócios",
+      "arquivo": "empresa/produtos/guia-automacao/guia-automacao-negocios.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle: Todos os 5 produtos",
+      "arquivo": "bundle",
+      "preco": 79.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
     }
   ],
   "servicos": [

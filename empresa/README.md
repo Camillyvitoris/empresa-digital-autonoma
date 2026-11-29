@@ -7,22 +7,38 @@
 
 ## O QUE FOI CRIADO (HOJE)
 
-### Produtos Digitais (prontos para venda)
-1. **Pack de 60 Prompts de IA para Negócios** — `empresa/produtos/prompts-pack/`
-   - 60 prompts organizados em 10 categorias
-   - Preço sugerido: R$ 29-49
-   - Status: ✅ Pronto
+### Produtos Digitais (6 produtos prontos para venda)
+1. **Pack de 60 Prompts de IA para Negócios** — R$ 39,90
+   - 60 prompts em 10 categorias
+   - Arquivo: `empresa/produtos/prompts-pack/`
 
-2. **E-book: IA para Pequenos Negócios** — `empresa/produtos/ebook-ia/`
-   - 12 capítulos, plano de 7 dias, checklist
-   - Preço sugerido: R$ 19-39
-   - Status: ✅ Pronto
+2. **E-book: IA para Pequenos Negócios** — R$ 29,90
+   - 12 capítulos + plano de 7 dias + checklist
+   - Arquivo: `empresa/produtos/ebook-ia/`
 
+3. **Mini-Ebook: 50 Ideias de Negócio com IA** — R$ 14,90
+   - 50 ideias com investimento, potencial e dificuldade
+   - Arquivo: `empresa/produtos/mini-ebook-50-ideias/`
+
+4. **Kit de Templates de Posts para Instagram** — R$ 19,90
+   - 30 templates prontos para Canva
+   - Arquivo: `empresa/produtos/kit-templates-instagram/`
+
+5. **Guia de Automação para Negócios** — R$ 29,90
+   - 10 automações + guia passo a passo
+   - Arquivo: `empresa/produtos/guia-automacao/`
+
+6. **Bundle (todos os 5)** — R$ 79,90 (desconto ~30%)
+
+### Páginas e Links
 - **Landing Page (publicada):** https://camillyvitoris.github.io/ia-pequenos-negocios-landing/
-- **Repositório GitHub:** https://github.com/Camillyvitoris/ia-pequenos-negocios-landing
+- **Repositório GitHub (empresa):** https://github.com/Camillyvitoris/empresa-digital-autonoma
+- **Repositório GitHub (landing):** https://github.com/Camillyvitoris/ia-pequenos-negocios-landing
 
 ### Prospecção
 4. **Plano de Prospecção Completo** — `empresa/prospeccao/plano-prospeccao.md`
+   - 6 serviços, 3 públicos-alvo, mensagens prontas
+   - Status: ✅ Pronto
    - 6 serviços, 3 públicos-alvo, mensagens prontas
    - Status: ✅ Pronto
 
@@ -83,7 +99,7 @@
 |------|-------|
 | Receita recebida | R$ 0 |
 | Vendas confirmadas | 0 |
-| Produtos disponíveis | 2 |
+| Produtos disponíveis | 6 |
 | Serviços oferecidos | 6 |
 | Clientes encontrados | 0 |
 | Clientes contatados | 0 |
