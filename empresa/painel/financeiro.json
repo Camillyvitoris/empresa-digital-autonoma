@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "empresa": "Empresa Digital Autônoma",
+    "moeda": "BRL",
+    "meta1": { "valor": 100, "prazo": "2026-11-30", "status": "em andamento" },
+    "meta2": { "valor": 10000, "prazo": "2026-12-31", "status": "em andamento" },
+    "criado_em": "2026-11-29"
+  },
+  "financeiro": {
+    "receita_recebida": 0,
+    "lucro_liquido": 0,
+    "vendas_confirmadas": 0,
+    "custos": 0,
+    "investimentos": 0
+  },
+  "funil": {
+    "clientes_encontrados": 0,
+    "clientes_contatados": 0,
+    "propostas_enviadas": 0,
+    "taxa_conversao": 0
+  },
+  "produtos": [
+    {
+      "nome": "Pack de 60 Prompts de IA para Negócios",
+      "arquivo": "empresa/produtos/prompts-pack/pack-prompts-ia-negocios.md",
+      "preco": 39.90,
+      "status": "pronto",
+      "plataforma": "a definir (Gumroad/Kiwify/Hotmart)"
+    },
+    {
+      "nome": "E-book: IA para Pequenos Negócios",
+      "arquivo": "empresa/produtos/ebook-ia/guia-ia-pequenos-negocios.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "a definir (Gumroad/Kiwify/Hotmart)"
+    }
+  ],
+  "servicos": [
+    {"nome": "Criação de conteúdo (10 posts)", "preco": 97, "status": "disponível"},
+    {"nome": "Página de vendas (HTML)", "preco": 197, "status": "disponível"},
+    {"nome": "Pack de prompts personalizado", "preco": 47, "status": "disponível"},
+    {"nome": "Automação de atendimento (chatbot)", "preco": 297, "status": "disponível"},
+    {"nome": "Gestão de redes sociais (mês)", "preco": 497, "status": "disponível"},
+    {"nome": "E-book / guia digital", "preco": 147, "status": "disponível"}
+  ],
+  "estrategias_funcionaram": [],
+  "estrategias_falharam": []
+}
