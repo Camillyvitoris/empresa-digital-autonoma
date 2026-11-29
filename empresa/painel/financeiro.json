@@ -61,6 +61,90 @@
       "preco": 79.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Vendas para Pequenos Negócios",
+      "arquivo": "empresa/produtos/guia-vendas/guia-vendas-pequenos-negocios.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Pack de Prompts para Redes Sociais",
+      "arquivo": "empresa/produtos/prompts-redes-sociais/prompts-redes-sociais.md",
+      "preco": 24.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Templates de E-mail Marketing (25 templates)",
+      "arquivo": "empresa/produtos/templates-email/templates-email-marketing.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de SEO para Pequenos Negócios",
+      "arquivo": "empresa/produtos/guia-seo/guia-seo-pequenos-negocios.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de WhatsApp Business para Negócios",
+      "arquivo": "empresa/produtos/guia-whatsapp/guia-whatsapp-business.md",
+      "preco": 24.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Afiliados para Iniciantes",
+      "arquivo": "empresa/produtos/guia-afiliados/guia-afiliados-iniciantes.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Canva para Negócios",
+      "arquivo": "empresa/produtos/guia-canva/guia-canva-negocios.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Criação de Conteúdo com IA",
+      "arquivo": "empresa/produtos/guia-conteudo-ia/guia-conteudo-ia.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Notion para Produtividade",
+      "arquivo": "empresa/produtos/guia-notion/guia-notion-produtividade.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Amazon KDP para Iniciantes",
+      "arquivo": "empresa/produtos/guia-kdp/guia-kdp-iniciantes.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Guia de Vídeos com IA",
+      "arquivo": "empresa/produtos/guia-video-ia/guia-video-ia.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 17 produtos)",
+      "arquivo": "bundle",
+      "preco": 499.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
     }
   ],
   "servicos": [
