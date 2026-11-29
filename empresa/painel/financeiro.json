@@ -175,9 +175,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 22 produtos)",
+      "nome": "Guia de Copywriting para Negócios",
+      "arquivo": "empresa/produtos/guia-copywriting/guia-copywriting-negocios.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 23 produtos)",
       "arquivo": "bundle",
-      "preco": 749.90,
+      "preco": 799.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
