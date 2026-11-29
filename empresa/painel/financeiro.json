@@ -259,9 +259,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 34 produtos)",
+      "nome": "Guia de Criação de Sites com IA",
+      "arquivo": "empresa/produtos/guia-sites/guia-criacao-sites-ia.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 35 produtos)",
       "arquivo": "bundle",
-      "preco": 1399.90,
+      "preco": 1499.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
