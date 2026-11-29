@@ -238,9 +238,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 31 produtos)",
+      "nome": "Guia de Podcast com IA",
+      "arquivo": "empresa/produtos/guia-podcast/guia-podcast-ia.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 32 produtos)",
       "arquivo": "bundle",
-      "preco": 1249.90,
+      "preco": 1299.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
