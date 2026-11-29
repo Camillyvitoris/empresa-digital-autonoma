@@ -168,9 +168,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 21 produtos)",
+      "nome": "Guia de Chatbot com IA",
+      "arquivo": "empresa/produtos/guia-chatbot/guia-chatbot-ia.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 22 produtos)",
       "arquivo": "bundle",
-      "preco": 699.90,
+      "preco": 749.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
