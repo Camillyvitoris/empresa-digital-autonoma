@@ -203,9 +203,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 26 produtos)",
+      "nome": "Guia de E-mail Marketing para Negócios",
+      "arquivo": "empresa/produtos/guia-email-marketing/guia-email-marketing.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 27 produtos)",
       "arquivo": "bundle",
-      "preco": 949.90,
+      "preco": 999.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
