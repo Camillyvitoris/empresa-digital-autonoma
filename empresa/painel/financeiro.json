@@ -224,9 +224,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 29 produtos)",
+      "nome": "Guia de Infoprodutos para Iniciantes",
+      "arquivo": "empresa/produtos/guia-infoprodutos/guia-infoprodutos-iniciantes.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 30 produtos)",
       "arquivo": "bundle",
-      "preco": 1099.90,
+      "preco": 1199.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
