@@ -217,9 +217,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 28 produtos)",
+      "nome": "Guia de Assistente Virtual com IA",
+      "arquivo": "empresa/produtos/guia-assistente-virtual/guia-assistente-virtual.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 29 produtos)",
       "arquivo": "bundle",
-      "preco": 1049.90,
+      "preco": 1099.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
