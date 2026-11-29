@@ -161,9 +161,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 20 produtos)",
+      "nome": "Guia de Stock Photos/Videos com IA",
+      "arquivo": "empresa/produtos/guia-stock/guia-stock-ia.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 21 produtos)",
       "arquivo": "bundle",
-      "preco": 649.90,
+      "preco": 699.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
