@@ -140,9 +140,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 17 produtos)",
+      "nome": "Guia de Micro-SaaS para Iniciantes",
+      "arquivo": "empresa/produtos/guia-micro-saas/guia-micro-saas.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 18 produtos)",
       "arquivo": "bundle",
-      "preco": 499.90,
+      "preco": 549.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
