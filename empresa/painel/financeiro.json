@@ -147,9 +147,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 18 produtos)",
+      "nome": "Guia de Print on Demand (POD)",
+      "arquivo": "empresa/produtos/guia-pod/guia-print-on-demand.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 19 produtos)",
       "arquivo": "bundle",
-      "preco": 549.90,
+      "preco": 599.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
