@@ -252,9 +252,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 33 produtos)",
+      "nome": "Guia de Análise de Dados com IA",
+      "arquivo": "empresa/produtos/guia-analise-dados/guia-analise-dados-ia.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 34 produtos)",
       "arquivo": "bundle",
-      "preco": 1349.90,
+      "preco": 1399.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
