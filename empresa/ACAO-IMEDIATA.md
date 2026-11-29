@@ -106,6 +106,7 @@ Se não for o momento, sem problemas! 😊
 | `empresa/produtos/ebook-ia/` | E-book IA (produto 2) | Vender por R$ 29,90 |
 | `empresa/produtos/mini-ebook-50-ideias/` | 50 ideias (produto 3) | Vender por R$ 14,90 |
 | `empresa/produtos/kit-templates-instagram/` | Templates (produto 4) | Vender por R$ 19,90 |
+| `empresa/produtos/guia-automacao/` | Guia Automação (produto 5) | Vender por R$ 29,90 |
 | `empresa/vendas/landing-page-ia-negocios.html` | Landing page | Publicar (Netlify) |
 | `empresa/vendas/guia-publicacao.md` | Guia de publicação | Siga passo a passo |
 | `empresa/prospeccao/plano-prospeccao.md` | Plano de prospecção | Mensagens prontas |
@@ -123,9 +124,10 @@ Se não for o momento, sem problemas! 😊
 | E-book IA | R$ 29,90 | ebook-ia/ | ✅ Pronto |
 | 50 Ideias de Negócio | R$ 14,90 | mini-ebook-50-ideias/ | ✅ Pronto |
 | Kit Templates IG | R$ 19,90 | kit-templates-instagram/ | ✅ Pronto |
+| Guia Automação | R$ 29,90 | guia-automacao/ | ✅ Pronto |
 | **Bundle (todos)** | **R$ 79,90** | — | ✅ Pronto |
 
-**Bundle:** Venda os 4 produtos juntos por R$ 79,90 (desconto de ~30%)
+**Bundle:** Venda os 5 produtos juntos por R$ 79,90 (desconto de ~30%)
 
 ---
 
@@ -175,7 +177,8 @@ Estou aqui para ajudar a executar, não apenas planejar.
 ## 🔗 LINKS PUBLICADOS
 
 - **Landing Page:** https://camillyvitoris.github.io/ia-pequenos-negocios-landing/
-- **Repositório GitHub:** https://github.com/Camillyvitoris/ia-pequenos-negocios-landing
+- **Repositório GitHub (empresa):** https://github.com/Camillyvitoris/empresa-digital-autonoma
+- **Repositório GitHub (landing):** https://github.com/Camillyvitoris/ia-pequenos-negocios-landing
 
 ---
 
