@@ -266,9 +266,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 35 produtos)",
+      "nome": "Guia de Venda de Templates Notion",
+      "arquivo": "empresa/produtos/guia-templates-notion/guia-templates-notion.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 36 produtos)",
       "arquivo": "bundle",
-      "preco": 1499.90,
+      "preco": 1549.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
