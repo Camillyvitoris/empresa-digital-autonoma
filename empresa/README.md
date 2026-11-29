@@ -7,33 +7,52 @@
 
 ## O QUE FOI CRIADO (HOJE)
 
-### Produtos Digitais (6 produtos prontos para venda)
-1. **Pack de 60 Prompts de IA para Negócios** — R$ 39,90
-   - 60 prompts em 10 categorias
-   - Arquivo: `empresa/produtos/prompts-pack/`
+### Produtos Digitais (35 produtos prontos para venda)
 
-2. **E-book: IA para Pequenos Negócios** — R$ 29,90
-   - 12 capítulos + plano de 7 dias + checklist
-   - Arquivo: `empresa/produtos/ebook-ia/`
-
-3. **Mini-Ebook: 50 Ideias de Negócio com IA** — R$ 14,90
-   - 50 ideias com investimento, potencial e dificuldade
-   - Arquivo: `empresa/produtos/mini-ebook-50-ideias/`
-
-4. **Kit de Templates de Posts para Instagram** — R$ 19,90
-   - 30 templates prontos para Canva
-   - Arquivo: `empresa/produtos/kit-templates-instagram/`
-
-5. **Guia de Automação para Negócios** — R$ 29,90
-   - 10 automações + guia passo a passo
-   - Arquivo: `empresa/produtos/guia-automacao/`
-
-6. **Bundle (todos os 5)** — R$ 79,90 (desconto ~30%)
+| # | Produto | Preço | Arquivo |
+|---|---------|-------|---------|
+| 1 | Pack de 60 Prompts de IA para Negócios | R$ 39,90 | prompts-pack/ |
+| 2 | E-book: IA para Pequenos Negócios | R$ 29,90 | ebook-ia/ |
+| 3 | Mini-Ebook: 50 Ideias de Negócio com IA | R$ 14,90 | mini-ebook-50-ideias/ |
+| 4 | Kit de Templates de Posts para Instagram | R$ 19,90 | kit-templates-instagram/ |
+| 5 | Guia de Automação para Negócios | R$ 29,90 | guia-automacao/ |
+| 6 | Guia de Vendas para Pequenos Negócios | R$ 29,90 | guia-vendas/ |
+| 7 | Pack de Prompts para Redes Sociais | R$ 24,90 | prompts-redes-sociais/ |
+| 8 | Templates de E-mail Marketing (25) | R$ 19,90 | templates-email/ |
+| 9 | Guia de SEO para Pequenos Negócios | R$ 29,90 | guia-seo/ |
+| 10 | Guia de WhatsApp Business | R$ 24,90 | guia-whatsapp/ |
+| 11 | Guia de Afiliados para Iniciantes | R$ 19,90 | guia-afiliados/ |
+| 12 | Guia de Canva para Negócios | R$ 19,90 | guia-canva/ |
+| 13 | Guia de Criação de Conteúdo com IA | R$ 29,90 | guia-conteudo-ia/ |
+| 14 | Guia de Notion para Produtividade | R$ 19,90 | guia-notion/ |
+| 15 | Guia de Amazon KDP para Iniciantes | R$ 29,90 | guia-kdp/ |
+| 16 | Guia de Vídeos com IA | R$ 29,90 | guia-video-ia/ |
+| 17 | Guia de Print on Demand (POD) | R$ 29,90 | guia-pod/ |
+| 18 | Guia de Transcrição com IA | R$ 19,90 | guia-transcricao/ |
+| 19 | Guia de Stock Photos/Videos com IA | R$ 29,90 | guia-stock/ |
+| 20 | Guia de Chatbot com IA | R$ 29,90 | guia-chatbot/ |
+| 21 | Guia de Copywriting para Negócios | R$ 29,90 | guia-copywriting/ |
+| 22 | Guia de Narração com IA | R$ 19,90 | guia-narracao/ |
+| 23 | Guia de Gestão de Redes Sociais | R$ 29,90 | guia-social-media/ |
+| 24 | Guia de Design Gráfico com IA | R$ 19,90 | guia-design/ |
+| 25 | Guia de E-mail Marketing | R$ 29,90 | guia-email-marketing/ |
+| 26 | Guia de UGC para Criadores | R$ 19,90 | guia-ugc/ |
+| 27 | Guia de Assistente Virtual com IA | R$ 19,90 | guia-assistente-virtual/ |
+| 28 | Guia de Infoprodutos para Iniciantes | R$ 29,90 | guia-infoprodutos/ |
+| 29 | Guia de Mentoria e Consultoria | R$ 29,90 | guia-mentoria/ |
+| 30 | Guia de Podcast com IA | R$ 19,90 | guia-podcast/ |
+| 31 | Guia de Tradução com IA | R$ 19,90 | guia-traducao/ |
+| 32 | Guia de Análise de Dados com IA | R$ 29,90 | guia-analise-dados/ |
+| 33 | Guia de Criação de Sites com IA | R$ 29,90 | guia-sites/ |
+| 34 | Guia de Micro-SaaS para Iniciantes | R$ 29,90 | guia-micro-saas/ |
+| 35 | Bundle Master (todos os 35) | R$ 1499,90 | bundle |
 
 ### Páginas e Links
-- **Landing Page (publicada):** https://camillyvitoris.github.io/ia-pequenos-negocios-landing/
+- **Landing Page (produto):** https://camillyvitoris.github.io/ia-pequenos-negocios-landing/
+- **Landing Page (bundle):** https://camillyvitoris.github.io/bundle-master-landing/
 - **Repositório GitHub (empresa):** https://github.com/Camillyvitoris/empresa-digital-autonoma
-- **Repositório GitHub (landing):** https://github.com/Camillyvitoris/ia-pequenos-negocios-landing
+- **Repositório GitHub (landing produto):** https://github.com/Camillyvitoris/ia-pequenos-negocios-landing
+- **Repositório GitHub (landing bundle):** https://github.com/Camillyvitoris/bundle-master-landing
 
 ### Prospecção
 4. **Plano de Prospecção Completo** — `empresa/prospeccao/plano-prospeccao.md`
@@ -99,7 +118,7 @@
 |------|-------|
 | Receita recebida | R$ 0 |
 | Vendas confirmadas | 0 |
-| Produtos disponíveis | 6 |
+| Produtos disponíveis | 35 |
 | Serviços oferecidos | 6 |
 | Clientes encontrados | 0 |
 | Clientes contatados | 0 |
