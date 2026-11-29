@@ -210,9 +210,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 27 produtos)",
+      "nome": "Guia de UGC para Criadores",
+      "arquivo": "empresa/produtos/guia-ugc/guia-ugc-creator.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 28 produtos)",
       "arquivo": "bundle",
-      "preco": 999.90,
+      "preco": 1049.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
