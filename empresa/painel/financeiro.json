@@ -182,9 +182,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 23 produtos)",
+      "nome": "Guia de Narração com IA",
+      "arquivo": "empresa/produtos/guia-narracao/guia-narracao-ia.md",
+      "preco": 19.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 24 produtos)",
       "arquivo": "bundle",
-      "preco": 799.90,
+      "preco": 849.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
