@@ -189,9 +189,16 @@
       "plataforma": "Kiwify/Gumroad/Hotmart"
     },
     {
-      "nome": "Bundle Master (todos os 24 produtos)",
+      "nome": "Guia de Gestão de Redes Sociais",
+      "arquivo": "empresa/produtos/guia-social-media/guia-gestao-redes-sociais.md",
+      "preco": 29.90,
+      "status": "pronto",
+      "plataforma": "Kiwify/Gumroad/Hotmart"
+    },
+    {
+      "nome": "Bundle Master (todos os 25 produtos)",
       "arquivo": "bundle",
-      "preco": 849.90,
+      "preco": 899.90,
       "status": "pronto",
       "plataforma": "Kiwify/Gumroad/Hotmart"
     }
